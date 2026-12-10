@@ -72,7 +72,6 @@ def frame(elapsed):
       }
 
       // Bấm/chạm: tạm dừng. Phím R hoặc bấm đúp: chạy lại.
-      const replay = () => { elapsed = 0; paused = false; };
       canvas.addEventListener("click", () => { paused = !paused; });
       canvas.addEventListener("dblclick", replay);
       addEventListener("keydown", (e) => { if (e.key.toLowerCase() === "r") replay(); });
